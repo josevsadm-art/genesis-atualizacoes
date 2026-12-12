@@ -1,11 +1,17 @@
 {
-    "schema":  1,
-    "product":  "Genesis",
-    "latest":  {
-                   "version":  "5.0.1",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.1-beta15.exe",
-                   "sha256":  "222d5673e1abcf5cb792ebc7becf27500ebae349953bafa393277a90e2bb7cc2",
-                   "size":  6983261,
-                   "notes":  "Genesis 5.0.1 beta 15: primeira versao com atualizacao pela internet."
-               }
+  "schema": 1,
+  "product": "Genesis",
+  "latest": {
+    "version": "5.0.2",
+    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.2-beta16.exe",
+    "sha256": "ad1c8fb85e21440b6fa23b6126aa135807f44d1bee87e72e7f9c1df96461bd09",
+    "size": 6984246,
+    "notes": "Genesis 5.0.2 beta 16: icone novo do Genesis."
+  },
+  "previous": {
+    "version": "5.0.1",
+    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.1-beta15.exe",
+    "sha256": "222d5673e1abcf5cb792ebc7becf27500ebae349953bafa393277a90e2bb7cc2",
+    "size": 6983261
+  }
 }
