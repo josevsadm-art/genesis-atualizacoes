@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "Genesis",
   "latest": {
+    "version": "5.0.6",
+    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.6-beta20.exe",
+    "sha256": "e3aefea8b6bcb7e322c389a614e6babebde0cdd4c82a52263b57a74ae5f369e9",
+    "size": 7037211,
+    "notes": "Genesis 5.0.6 beta 20: nova abertura com a marca Crown."
+  },
+  "previous": {
     "version": "5.0.5",
     "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.5-beta19.exe",
     "sha256": "c40205815fde092d933c0bda2931e558a2f3754dab85b01e19a0233bbd322d4b",
-    "size": 7013800,
-    "notes": "Genesis 5.0.5 beta 19: a Biblioteca abre no Inicio, em blocos (pendencias, novidades da Loja, categorias com foto e presets)."
-  },
-  "previous": {
-    "version": "5.0.4",
-    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.4-beta18.exe",
-    "sha256": "d689417a65998caddce84b00c85daeb7f53c757b3c2a714f5a7ced7d23950a1b",
-    "size": 6994465
+    "size": 7013800
   }
 }
