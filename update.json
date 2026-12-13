@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "Genesis",
   "latest": {
+    "version": "5.0.5",
+    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.5-beta19.exe",
+    "sha256": "c40205815fde092d933c0bda2931e558a2f3754dab85b01e19a0233bbd322d4b",
+    "size": 7013800,
+    "notes": "Genesis 5.0.5 beta 19: a Biblioteca abre no Inicio, em blocos (pendencias, novidades da Loja, categorias com foto e presets)."
+  },
+  "previous": {
     "version": "5.0.4",
     "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.4-beta18.exe",
     "sha256": "d689417a65998caddce84b00c85daeb7f53c757b3c2a714f5a7ced7d23950a1b",
-    "size": 6994465,
-    "notes": "Genesis 5.0.4 beta 18: Instalar ao fechar volta a funcionar (o instalador espera o Genesis fechar)."
-  },
-  "previous": {
-    "version": "5.0.3",
-    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.3-beta17.exe",
-    "sha256": "cd8690b24492aca18908b376e5b74b2e23984e7d2fabcb04cd79cee9b65dc44d",
-    "size": 6994169
+    "size": 6994465
   }
 }
