@@ -2,16 +2,16 @@
   "schema": 1,
   "product": "Genesis",
   "latest": {
+    "version": "5.0.7",
+    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.7-beta21.exe",
+    "sha256": "b1342e90ef4a4c5b878fdcfcd2dd2a0d96ef5f3419d5aa65a922778350a3db08",
+    "size": 7067851,
+    "notes": "Genesis 5.0.7 beta 21: novo visual Grafite em todas as telas (Palco, Editor, Biblioteca, Adicionar plugin, Ajustes) e a foto do plugin inteira no lugar do bloco."
+  },
+  "previous": {
     "version": "5.0.6",
     "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.6-beta20.exe",
     "sha256": "e3aefea8b6bcb7e322c389a614e6babebde0cdd4c82a52263b57a74ae5f369e9",
-    "size": 7037211,
-    "notes": "Genesis 5.0.6 beta 20: nova abertura com a marca Crown."
-  },
-  "previous": {
-    "version": "5.0.5",
-    "url": "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.5-beta19.exe",
-    "sha256": "c40205815fde092d933c0bda2931e558a2f3754dab85b01e19a0233bbd322d4b",
-    "size": 7013800
+    "size": 7037211
   }
 }
