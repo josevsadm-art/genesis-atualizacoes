@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.12",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.12-beta26.exe",
-                   "sha256":  "703598dad1aa16be157be71e92e71b74a9f91bc2ca7fe7d41176c9d21e0bd944",
-                   "size":  7124058,
-                   "notes":  "Visual Grafite no Editor e nos Ajustes. Editor: coluna Cartuchos com busca, painel do bloco com a foto do plugin e os knobs dos controles, Abrir plugin, Mapear MIDI e Trocar (troca o plugin mantendo as ligacoes). Ajustes: painel unico com o driver, knobs de taxa e buffer, latencia, Medir e Testar saida, chaves das entradas MIDI, Palco e Sistema."
+                   "version":  "5.0.13",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.13-beta27.exe",
+                   "sha256":  "d29424dbe069b757020a726a0028794d7cc2f07c2b86f300162d20af45ef9ab5",
+                   "size":  7194268,
+                   "notes":  "NAM e IR voltaram, agora pela parceria com a TONE3000: no Editor, \"Outro bloco\" \u003e TONE3000. Entre com a sua conta TONE3000, escolha um tone e o Genesis baixa o pacote inteiro; troque de modelo sem internet; \"Meus arquivos\" usa um .nam ou .wav seu. Tela \"Seus tones\" com abas, A2/A1 e busca, e a marca T3K nos blocos."
                },
     "previous":  {
-                     "version":  "5.0.10",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.10-beta24.exe",
-                     "sha256":  "05d49ff6f2fe6ea841721d24ce7017f7e9e4d2fb1db89afe8ae6df6d1ee070e0",
-                     "size":  7089839
+                     "version":  "5.0.12",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.12-beta26.exe",
+                     "sha256":  "703598dad1aa16be157be71e92e71b74a9f91bc2ca7fe7d41176c9d21e0bd944",
+                     "size":  7124058
                  }
 }
