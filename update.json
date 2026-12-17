@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.26",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.26-beta40.exe",
-                   "sha256":  "0102e3860dab66e58b7aba5067c05cf62e932eb45db5f64fef74264330d4948f",
-                   "size":  7273340,
-                   "notes":  "Biblioteca: aba NAM e IR (tones da TONE3000 baixados) e aba Presets"
+                   "version":  "5.0.27",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.27-beta41.exe",
+                   "sha256":  "36e0c4a23886655cae8d4392b560042b0741ed20b276315dac61bc9662b5f63a",
+                   "size":  7276131,
+                   "notes":  "Painel do tone: Spread (largura estereo)"
                },
     "previous":  {
-                     "version":  "5.0.25",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.25-beta39.exe",
-                     "sha256":  "2eed21dfcf67b7b5aaae372cdcb0187e39aaaf005eb93626f0929f14ebcebfc2",
-                     "size":  7271264
+                     "version":  "5.0.26",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.26-beta40.exe",
+                     "sha256":  "0102e3860dab66e58b7aba5067c05cf62e932eb45db5f64fef74264330d4948f",
+                     "size":  7273340
                  }
 }
