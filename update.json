@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.20",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.20-beta34.exe",
-                   "sha256":  "7fa43f34667651b5729537c0486896fd74280a29e4e94b159537ba4b5dc95515",
-                   "size":  7216973,
-                   "notes":  "5.0.20 beta 34: QR code no login por codigo da TONE3000 (escaneie com o celular)."
+                   "version":  "5.0.21",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.21-beta35.exe",
+                   "sha256":  "5445b8e0e3e13af1572ff9c7a62585912800eb5aa2024f09e40f410459fdc0f8",
+                   "size":  7218346,
+                   "notes":  "Split estéreo esquerda/direita (chave na gaveta do Split), botão Novo preset no Editor, troca de plugin e blocos nativos mantêm os cabos nas 4 fileiras, aba dobrada do Editor com o nome do bloco e QR code no login da TONE3000."
                },
     "previous":  {
-                     "version":  "5.0.17",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.17-beta31.exe",
-                     "sha256":  "e081ba1da4fefce212ef32c92802c785d60c5df917f07b8d1871a83e5fe0c6c0",
-                     "size":  7203806
+                     "version":  "5.0.20",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.20-beta34.exe",
+                     "sha256":  "7fa43f34667651b5729537c0486896fd74280a29e4e94b159537ba4b5dc95515",
+                     "size":  7216973
                  }
 }
