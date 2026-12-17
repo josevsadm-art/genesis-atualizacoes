@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.17",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.17-beta31.exe",
-                   "sha256":  "e081ba1da4fefce212ef32c92802c785d60c5df917f07b8d1871a83e5fe0c6c0",
-                   "size":  7203806,
-                   "notes":  "5.0.17 beta 31: foto do tone TONE3000 no bloco NAM/IR da cadeia (tambem para pacotes baixados antes); descricao do tone sem sobreposicao; Carregar mais na biblioteca; entrar com codigo."
+                   "version":  "5.0.20",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.20-beta34.exe",
+                   "sha256":  "7fa43f34667651b5729537c0486896fd74280a29e4e94b159537ba4b5dc95515",
+                   "size":  7216973,
+                   "notes":  "5.0.20 beta 34: QR code no login por codigo da TONE3000 (escaneie com o celular)."
                },
     "previous":  {
-                     "version":  "5.0.16",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.16-beta30.exe",
-                     "sha256":  "cc28b0fb8c90be020c0c60eeea526b1ba0596457d78c11c3932f9a25cc5bbfa0",
-                     "size":  7201105
+                     "version":  "5.0.17",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.17-beta31.exe",
+                     "sha256":  "e081ba1da4fefce212ef32c92802c785d60c5df917f07b8d1871a83e5fe0c6c0",
+                     "size":  7203806
                  }
 }
