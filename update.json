@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.22",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.22-beta36.exe",
-                   "sha256":  "022afa63e8cd42562ed5f81ab82aa6443fc39a6755d4cb9a8976600617cba887",
-                   "size":  7254656,
-                   "notes":  "Login da TONE3000 dentro do Genesis: a janela de login abre no proprio Genesis (sem navegador externo); sem WebView2 ou sem internet volta para o login por codigo."
+                   "version":  "5.0.23",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.23-beta37.exe",
+                   "sha256":  "8326077f941dafa0a6e6c5bdf726d3ad50f7771f8171a6c534346db338fc41f5",
+                   "size":  7255791,
+                   "notes":  "Biblioteca: botao Ocultar na ficha e etiqueta EM USO nos cartoes dos plugins instalados."
                },
     "previous":  {
-                     "version":  "5.0.21",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.21-beta35.exe",
-                     "sha256":  "5445b8e0e3e13af1572ff9c7a62585912800eb5aa2024f09e40f410459fdc0f8",
-                     "size":  7218346
+                     "version":  "5.0.22",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.22-beta36.exe",
+                     "sha256":  "022afa63e8cd42562ed5f81ab82aa6443fc39a6755d4cb9a8976600617cba887",
+                     "size":  7254656
                  }
 }
