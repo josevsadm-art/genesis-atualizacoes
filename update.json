@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.25",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.25-beta39.exe",
-                   "sha256":  "2eed21dfcf67b7b5aaae372cdcb0187e39aaaf005eb93626f0929f14ebcebfc2",
-                   "size":  7271264,
-                   "notes":  "Painel do tone: Gate, cortes de 24 dB/oitava com curva no espectro, nomes Input/Gate/Mix/Output"
+                   "version":  "5.0.26",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.26-beta40.exe",
+                   "sha256":  "0102e3860dab66e58b7aba5067c05cf62e932eb45db5f64fef74264330d4948f",
+                   "size":  7273340,
+                   "notes":  "Biblioteca: aba NAM e IR (tones da TONE3000 baixados) e aba Presets"
                },
     "previous":  {
-                     "version":  "5.0.24",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.24-beta38.exe",
-                     "sha256":  "d28a95d957f7d39a0e08984832367c8dc1ed7712f34c2e2228e75a8a5643b097",
-                     "size":  7271323
+                     "version":  "5.0.25",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.25-beta39.exe",
+                     "sha256":  "2eed21dfcf67b7b5aaae372cdcb0187e39aaaf005eb93626f0929f14ebcebfc2",
+                     "size":  7271264
                  }
 }
