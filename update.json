@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.33",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.33-beta47.exe",
-                   "sha256":  "809e043004d9a563203bc658c4a900678b51df9abb8cbb1a05e6d21f346c12dd",
-                   "size":  7300893,
-                   "notes":  "Arrastar um plugin para outra fileira não muda mais o caminho da cadeia: os cabos entre fileiras (L1→L2, ramal do Split, Mixer) são mantidos."
+                   "version":  "5.0.34",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.34-beta48.exe",
+                   "sha256":  "0f3b34f0ad917eb42f426488fe3e46d4657a3052e73a62892ee9312a2eb75786",
+                   "size":  7306168,
+                   "notes":  "Foto dos plugins no Editor e no Palco: agora mostra só o pedal, sem barra, rodapé e fundo da janela, também em pedais grandes e escuros (Drive GT, Ratchet, Lamina). As fotos já guardadas são recortadas de novo sozinhas."
                },
     "previous":  {
-                     "version":  "5.0.32",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.32-beta46.exe",
-                     "sha256":  "78b5a88be01fd580696626b32594d54938ae6033670273b9717256c7369e7635",
-                     "size":  7299448
+                     "version":  "5.0.33",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.33-beta47.exe",
+                     "sha256":  "809e043004d9a563203bc658c4a900678b51df9abb8cbb1a05e6d21f346c12dd",
+                     "size":  7300893
                  }
 }
