@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.35",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.35-beta49.exe",
-                   "sha256":  "089314e3d6c7bd5f5c6ef669c8df4c956b70d9381d74070e71da06c2faf5eb7a",
-                   "size":  7307591,
-                   "notes":  "Presets: ajustes e correcoes da biblioteca de presets (PR 78)."
+                   "version":  "5.0.36",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.36-beta50.exe",
+                   "sha256":  "0a1e1fa4e025eaba0bcad0e20b50c1b063fef4c9a20b8400b2c78c3685adbfdc",
+                   "size":  13955464,
+                   "notes":  "Confirmar Instalar/Atualizar dentro da ficha, Ausente ambar (Revisao 48); nova tentativa"
                },
     "previous":  {
-                     "version":  "5.0.34",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.34-beta48.exe",
-                     "sha256":  "0f3b34f0ad917eb42f426488fe3e46d4657a3052e73a62892ee9312a2eb75786",
-                     "size":  7306168
+                     "version":  "5.0.35",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.35-beta49.exe",
+                     "sha256":  "089314e3d6c7bd5f5c6ef669c8df4c956b70d9381d74070e71da06c2faf5eb7a",
+                     "size":  7307591
                  }
 }
