@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.32",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.32-beta46.exe",
-                   "sha256":  "78b5a88be01fd580696626b32594d54938ae6033670273b9717256c7369e7635",
-                   "size":  7299448,
-                   "notes":  "NAM e IR abre a pagina do tone com Testar (Revisao 46)"
+                   "version":  "5.0.33",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.33-beta47.exe",
+                   "sha256":  "809e043004d9a563203bc658c4a900678b51df9abb8cbb1a05e6d21f346c12dd",
+                   "size":  7300893,
+                   "notes":  "Arrastar um plugin para outra fileira não muda mais o caminho da cadeia: os cabos entre fileiras (L1→L2, ramal do Split, Mixer) são mantidos."
                },
     "previous":  {
-                     "version":  "5.0.31",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.31-beta45.exe",
-                     "sha256":  "782b40fe356418dcc8c203addde2f4635f785a85b8b50f278bd4065267b01ca1",
-                     "size":  7300188
+                     "version":  "5.0.32",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.32-beta46.exe",
+                     "sha256":  "78b5a88be01fd580696626b32594d54938ae6033670273b9717256c7369e7635",
+                     "size":  7299448
                  }
 }
