@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.29",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.29-beta43.exe",
-                   "sha256":  "d594e9549a3465d5b2beaf0b04a45cc25f6174e841469be6cfc1e9ba7d9e9be5",
-                   "size":  7276405,
-                   "notes":  "Biblioteca: aba NAM e IR em grade igual ao desenho; Presets e NAM e IR em tela cheia"
+                   "version":  "5.0.30",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.30-beta44.exe",
+                   "sha256":  "0537e95b7f71d9802d32f2bfb3537f843b28ed003fc492c4ba5b2dd8534efbc6",
+                   "size":  7276489,
+                   "notes":  "Biblioteca: busca na fileira dos chips nas abas de tela cheia; IR no vao da grade NAM e IR"
                },
     "previous":  {
-                     "version":  "5.0.28",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.28-beta42.exe",
-                     "sha256":  "b40398c39f1c5e7cd3979323807a9c5482c4fd080c16b66c35301b92ed94a046",
-                     "size":  7273299
+                     "version":  "5.0.29",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.29-beta43.exe",
+                     "sha256":  "d594e9549a3465d5b2beaf0b04a45cc25f6174e841469be6cfc1e9ba7d9e9be5",
+                     "size":  7276405
                  }
 }
