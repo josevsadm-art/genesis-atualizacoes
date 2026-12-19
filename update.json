@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.38",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.38-beta52.exe",
-                   "sha256":  "a50e01140419b31e29f9bc2130f18ff8c30e20cc6ae8e002add8c1d51a6d69e2",
-                   "size":  13983333,
-                   "notes":  "Biblioteca: visor do topo por tela, O que e na ficha, categoria com livres da Loja, Loja no desenho com destaque que gira"
+                   "version":  "5.0.39",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.39-beta53.exe",
+                   "sha256":  "5585ca2cb7a9cfafca2e1ae92c124fd0faa6e81dcf856778ed27db96ae9d259a",
+                   "size":  13991266,
+                   "notes":  "NAM e IR: fotos dos tones e Novos na TONE3000"
                },
     "previous":  {
-                     "version":  "5.0.37",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.37-beta51.exe",
-                     "sha256":  "d039083b0c832ebc67dcbe0f1d8eb778357c3e0208e3a4e5bc57d41e87228c69",
-                     "size":  13968584
+                     "version":  "5.0.38",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.38-beta52.exe",
+                     "sha256":  "a50e01140419b31e29f9bc2130f18ff8c30e20cc6ae8e002add8c1d51a6d69e2",
+                     "size":  13983333
                  }
 }
