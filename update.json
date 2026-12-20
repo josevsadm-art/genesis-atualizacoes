@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.39",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.39-beta53.exe",
-                   "sha256":  "5585ca2cb7a9cfafca2e1ae92c124fd0faa6e81dcf856778ed27db96ae9d259a",
-                   "size":  13991266,
-                   "notes":  "NAM e IR: fotos dos tones e Novos na TONE3000"
+                   "version":  "5.0.40",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.40-beta54.exe",
+                   "sha256":  "adb4594e3ed34e50fb349e49b2847ce30256d8c9f4f045bb5c3ee5afaf78d238",
+                   "size":  13992359,
+                   "notes":  "Biblioteca: chips fixos e anel no Segure 2 s"
                },
     "previous":  {
-                     "version":  "5.0.38",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.38-beta52.exe",
-                     "sha256":  "a50e01140419b31e29f9bc2130f18ff8c30e20cc6ae8e002add8c1d51a6d69e2",
-                     "size":  13983333
+                     "version":  "5.0.39",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.39-beta53.exe",
+                     "sha256":  "5585ca2cb7a9cfafca2e1ae92c124fd0faa6e81dcf856778ed27db96ae9d259a",
+                     "size":  13991266
                  }
 }
