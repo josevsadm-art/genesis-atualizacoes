@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.42",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.42-beta56.exe",
-                   "sha256":  "a13d4602d9321e5a7c32de810b37ab8e8844f43dbbf775e923bd30f3927fc812",
-                   "size":  13993605,
-                   "notes":  "Revisao 51b: Editor, Ajustes MIDI (Canal de entrada, PC troca preset) e Mapear MIDI identicos ao Visual 9; foto do pedal sem escurecer."
+                   "version":  "5.0.43",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.43-beta57.exe",
+                   "sha256":  "5988adecf9ae67faac7689da1354c11d09f39c9c7d846749a2ebb23817f44edf",
+                   "size":  13995613,
+                   "notes":  "Biblioteca NAM e IR: Anterior/Proximo na pagina do tone, botao Testar no cartao e sugestoes Novos"
                },
     "previous":  {
-                     "version":  "5.0.41",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.41-beta55.exe",
-                     "sha256":  "345a62af2d537aded41f88d3c1ef1acbde158fe3e23a23bc8eae6fd0200cc217",
-                     "size":  13986100
+                     "version":  "5.0.42",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.42-beta56.exe",
+                     "sha256":  "a13d4602d9321e5a7c32de810b37ab8e8844f43dbbf775e923bd30f3927fc812",
+                     "size":  13993605
                  }
 }
