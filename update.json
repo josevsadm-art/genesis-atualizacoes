@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.40",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.40-beta54.exe",
-                   "sha256":  "adb4594e3ed34e50fb349e49b2847ce30256d8c9f4f045bb5c3ee5afaf78d238",
-                   "size":  13992359,
-                   "notes":  "Biblioteca: chips fixos e anel no Segure 2 s"
+                   "version":  "5.0.41",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.41-beta55.exe",
+                   "sha256":  "345a62af2d537aded41f88d3c1ef1acbde158fe3e23a23bc8eae6fd0200cc217",
+                   "size":  13986100,
+                   "notes":  "Visual novo (Visual 9): cada classe de efeito tem uma cor (o pedal ligado acende na cor da classe, desligado fica cinza; chave Cores por classe em Ajustes). Biblioteca com visor e busca no alto, Ajustes com abas em pilula, paginas Aparencia e MIDI no modelo do Painel, Mapear MIDI na cor do bloco e OUT em dB no topo."
                },
     "previous":  {
-                     "version":  "5.0.39",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.39-beta53.exe",
-                     "sha256":  "5585ca2cb7a9cfafca2e1ae92c124fd0faa6e81dcf856778ed27db96ae9d259a",
-                     "size":  13991266
+                     "version":  "5.0.40",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.40-beta54.exe",
+                     "sha256":  "adb4594e3ed34e50fb349e49b2847ce30256d8c9f4f045bb5c3ee5afaf78d238",
+                     "size":  13992359
                  }
 }
