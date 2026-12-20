@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.41",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.41-beta55.exe",
-                   "sha256":  "345a62af2d537aded41f88d3c1ef1acbde158fe3e23a23bc8eae6fd0200cc217",
-                   "size":  13986100,
-                   "notes":  "Visual novo (Visual 9): cada classe de efeito tem uma cor (o pedal ligado acende na cor da classe, desligado fica cinza; chave Cores por classe em Ajustes). Biblioteca com visor e busca no alto, Ajustes com abas em pilula, paginas Aparencia e MIDI no modelo do Painel, Mapear MIDI na cor do bloco e OUT em dB no topo."
+                   "version":  "5.0.42",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.42-beta56.exe",
+                   "sha256":  "a13d4602d9321e5a7c32de810b37ab8e8844f43dbbf775e923bd30f3927fc812",
+                   "size":  13993605,
+                   "notes":  "Revisao 51b: Editor, Ajustes MIDI (Canal de entrada, PC troca preset) e Mapear MIDI identicos ao Visual 9; foto do pedal sem escurecer."
                },
     "previous":  {
-                     "version":  "5.0.40",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.40-beta54.exe",
-                     "sha256":  "adb4594e3ed34e50fb349e49b2847ce30256d8c9f4f045bb5c3ee5afaf78d238",
-                     "size":  13992359
+                     "version":  "5.0.41",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.41-beta55.exe",
+                     "sha256":  "345a62af2d537aded41f88d3c1ef1acbde158fe3e23a23bc8eae6fd0200cc217",
+                     "size":  13986100
                  }
 }
