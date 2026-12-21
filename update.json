@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.45",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.45-beta59.exe",
-                   "sha256":  "fd7522053138476ce88f025d06ec15de8785cfc9d10ebb42d0431bb4b5e6a4e9",
-                   "size":  14015398,
-                   "notes":  "Início: a fila de instalação da Loja e o andamento do download aparecem nas Pendências."
+                   "version":  "5.0.46",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.46-beta60.exe",
+                   "sha256":  "995e0c908c21b13d8f40fb04e72fae762790ba72d321bb1e48b508815c4a9474",
+                   "size":  14015588,
+                   "notes":  "O Genesis agora avisa sozinho, ao abrir, quando existe uma atualização, mostrando o que muda e perguntando se você quer baixar. Biblioteca: fotos dos plugins aparecem na primeira entrada e depois de instalar. Início: Pendências mostra a fila e o andamento da instalação."
                },
     "previous":  {
-                     "version":  "5.0.44",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.44-beta58.exe",
-                     "sha256":  "920fefeaaf04e51bedafa7ee4d7b1c43fa051853c448178202dc122a9c1b9dd6",
-                     "size":  14016213
+                     "version":  "5.0.45",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.45-beta59.exe",
+                     "sha256":  "fd7522053138476ce88f025d06ec15de8785cfc9d10ebb42d0431bb4b5e6a4e9",
+                     "size":  14015398
                  }
 }
