@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.47",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.47-beta61.exe",
-                   "sha256":  "3a3be51af621cc7570b4fbe670586447de3d364966a3d8a716f290e7fadcab6d",
-                   "size":  14015733,
-                   "notes":  "Loja: o botão Atualizações saiu da fileira de botões (as atualizações continuam no bloco Atualizações do Início)."
+                   "version":  "5.0.48",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.48-beta62.exe",
+                   "sha256":  "e6f9e4e603f11b7ee90b0853dc0ef5a38d2cef0367f795c13af130bace1463df",
+                   "size":  14016173,
+                   "notes":  "Fotos dos plugins mais nítidas no Palco, no Editor e nas gavetas: a foto é reduzida uma vez, com qualidade, para o tamanho em que aparece, em vez de borrar e serrilhar o texto do plugin."
                },
     "previous":  {
-                     "version":  "5.0.46",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.46-beta60.exe",
-                     "sha256":  "995e0c908c21b13d8f40fb04e72fae762790ba72d321bb1e48b508815c4a9474",
-                     "size":  14015588
+                     "version":  "5.0.47",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.47-beta61.exe",
+                     "sha256":  "3a3be51af621cc7570b4fbe670586447de3d364966a3d8a716f290e7fadcab6d",
+                     "size":  14015733
                  }
 }
