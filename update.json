@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.49",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.49-beta63.exe",
-                   "sha256":  "8f13b2cf38458bcd3d8da0295fcd9cbec90227d9582000e54d31ac9a9a774022",
-                   "size":  14026231,
-                   "notes":  "Loja: os plugins ainda não instalados mostram a foto quando o catálogo assinado traz a imagem (baixada uma vez, conferida por SHA-256 e guardada no PC)."
+                   "version":  "5.0.50",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.50-beta64.exe",
+                   "sha256":  "ee072eeb1ef09ffe642f64f018def551e1a08d08289ce4793c437ffa5cc57adc",
+                   "size":  14027064,
+                   "notes":  "Ajustes \u003e Sistema: o nome da linha não some mais quando o mouse passa por cima."
                },
     "previous":  {
-                     "version":  "5.0.48",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.48-beta62.exe",
-                     "sha256":  "e6f9e4e603f11b7ee90b0853dc0ef5a38d2cef0367f795c13af130bace1463df",
-                     "size":  14016173
+                     "version":  "5.0.49",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.49-beta63.exe",
+                     "sha256":  "8f13b2cf38458bcd3d8da0295fcd9cbec90227d9582000e54d31ac9a9a774022",
+                     "size":  14026231
                  }
 }
