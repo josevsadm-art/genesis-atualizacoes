@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.43",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.43-beta57.exe",
-                   "sha256":  "5988adecf9ae67faac7689da1354c11d09f39c9c7d846749a2ebb23817f44edf",
-                   "size":  13995613,
-                   "notes":  "Biblioteca NAM e IR: Anterior/Proximo na pagina do tone, botao Testar no cartao e sugestoes Novos"
+                   "version":  "5.0.44",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.44-beta58.exe",
+                   "sha256":  "920fefeaaf04e51bedafa7ee4d7b1c43fa051853c448178202dc122a9c1b9dd6",
+                   "size":  14016213,
+                   "notes":  "Editor: grupos de cartuchos por classe e painel do bloco recolhivel com mini player (PR 105); Loja: fila de instalacao (PR 110); Biblioteca NAM e IR: busca da TONE3000 em abas Procurar/Favoritos/Criados/Usados recentemente/Baixados (PR 113)"
                },
     "previous":  {
-                     "version":  "5.0.42",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.42-beta56.exe",
-                     "sha256":  "a13d4602d9321e5a7c32de810b37ab8e8844f43dbbf775e923bd30f3927fc812",
-                     "size":  13993605
+                     "version":  "5.0.43",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.43-beta57.exe",
+                     "sha256":  "5988adecf9ae67faac7689da1354c11d09f39c9c7d846749a2ebb23817f44edf",
+                     "size":  13995613
                  }
 }
