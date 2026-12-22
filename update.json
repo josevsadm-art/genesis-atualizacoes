@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.50",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.50-beta64.exe",
-                   "sha256":  "ee072eeb1ef09ffe642f64f018def551e1a08d08289ce4793c437ffa5cc57adc",
-                   "size":  14027064,
-                   "notes":  "Ajustes \u003e Sistema: o nome da linha não some mais quando o mouse passa por cima."
+                   "version":  "5.0.51",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.51-beta65.exe",
+                   "sha256":  "f0722b6119280802aa83b0cc53cd60aefd99690c66b1f1e4d3b5e25da931bb1b",
+                   "size":  14030924,
+                   "notes":  "TONE3000: entrar na conta sem escolher amp, login com e-mail e codigo dentro da tela do Genesis (sem janela) e filtro por tipo de equipamento (amp, amp+gabinete, gabinete, pedal, outboard)"
                },
     "previous":  {
-                     "version":  "5.0.49",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.49-beta63.exe",
-                     "sha256":  "8f13b2cf38458bcd3d8da0295fcd9cbec90227d9582000e54d31ac9a9a774022",
-                     "size":  14026231
+                     "version":  "5.0.50",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.50-beta64.exe",
+                     "sha256":  "ee072eeb1ef09ffe642f64f018def551e1a08d08289ce4793c437ffa5cc57adc",
+                     "size":  14027064
                  }
 }
