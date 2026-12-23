@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.56",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.56-beta70.exe",
-                   "sha256":  "efd6e591eeffbb8f5d36a8c0f992bf1a43ab581632f8408ab46efcce7d05aa4e",
-                   "size":  14034261,
-                   "notes":  "Bypass do bloco agora acompanha o pisante do plugin (o plugin e o bloco ligam e desligam juntos). Drives em dual mono."
+                   "version":  "5.0.57",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.57-beta71.exe",
+                   "sha256":  "cd0f767fd5f08199bf0e1d083761fc5bee1e597cc57df84aa2da8cdcc47117cd",
+                   "size":  14037381,
+                   "notes":  "Mixer: cada linha agora tem nivel e balanco. Entrada estereo: nova opcao \"Somar em mono\"."
                },
     "previous":  {
-                     "version":  "5.0.55",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.55-beta69.exe",
-                     "sha256":  "cbb58dab20a2eb111e5a543b1dad156eddf304615290762f8798d893563f8431",
-                     "size":  14035519
+                     "version":  "5.0.56",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.56-beta70.exe",
+                     "sha256":  "efd6e591eeffbb8f5d36a8c0f992bf1a43ab581632f8408ab46efcce7d05aa4e",
+                     "size":  14034261
                  }
 }
