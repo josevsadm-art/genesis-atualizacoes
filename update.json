@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.53",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.53-beta67.exe",
-                   "sha256":  "03f99765a38921d0b3ab76daf1869de2c02c00eafbad69b07aec82500fcdb53d",
-                   "size":  14040190,
-                   "notes":  "Knobs dos Ajustes, MIDI, Aparencia e painel do TONE3000 sem a marca reta em cima (pareciam rachados). Ajustes organizados em seis blocos."
+                   "version":  "5.0.54",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.54-beta68.exe",
+                   "sha256":  "b4acd2296c29be737e4777306da6ae31e9dc687f401eb96b5ce1c28f28252ec7",
+                   "size":  14030886,
+                   "notes":  "Arrumacao interna: menus dos plugins num arquivo so, CI mais rapido e confiavel, conferencia da assinatura antes de publicar e correcao de compilacao do BB Driver. Nada muda no uso."
                },
     "previous":  {
-                     "version":  "5.0.52",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.52-beta66.exe",
-                     "sha256":  "1f904b828ac4728a642d4da0cffad4dc72c49d7ef1366d15eb5ee849fad7c064",
-                     "size":  14035212
+                     "version":  "5.0.53",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.53-beta67.exe",
+                     "sha256":  "03f99765a38921d0b3ab76daf1869de2c02c00eafbad69b07aec82500fcdb53d",
+                     "size":  14040190
                  }
 }
