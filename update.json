@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.54",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.54-beta68.exe",
-                   "sha256":  "b4acd2296c29be737e4777306da6ae31e9dc687f401eb96b5ce1c28f28252ec7",
-                   "size":  14030886,
-                   "notes":  "Arrumacao interna: menus dos plugins num arquivo so, CI mais rapido e confiavel, conferencia da assinatura antes de publicar e correcao de compilacao do BB Driver. Nada muda no uso."
+                   "version":  "5.0.55",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.55-beta69.exe",
+                   "sha256":  "cbb58dab20a2eb111e5a543b1dad156eddf304615290762f8798d893563f8431",
+                   "size":  14035519,
+                   "notes":  "Split e Mixer viram marcadores no cabo e a linha passa a ter 10 casas. Ao escolher um tone no Editor, filtro por tipo de equipamento. No bloco TONE3000, nova aba Mais com filtro DC e tempos do Gate."
                },
     "previous":  {
-                     "version":  "5.0.53",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.53-beta67.exe",
-                     "sha256":  "03f99765a38921d0b3ab76daf1869de2c02c00eafbad69b07aec82500fcdb53d",
-                     "size":  14040190
+                     "version":  "5.0.54",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.54-beta68.exe",
+                     "sha256":  "b4acd2296c29be737e4777306da6ae31e9dc687f401eb96b5ce1c28f28252ec7",
+                     "size":  14030886
                  }
 }
