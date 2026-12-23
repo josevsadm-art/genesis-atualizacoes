@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.52",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.52-beta66.exe",
-                   "sha256":  "1f904b828ac4728a642d4da0cffad4dc72c49d7ef1366d15eb5ee849fad7c064",
-                   "size":  14035212,
-                   "notes":  "Fotos dos plugins mais nítidas sem travar a tela, aviso de atualização ao abrir no momento certo, coroa maior na abertura e instalador com suporte opcional a MIDI Bluetooth."
+                   "version":  "5.0.53",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.53-beta67.exe",
+                   "sha256":  "03f99765a38921d0b3ab76daf1869de2c02c00eafbad69b07aec82500fcdb53d",
+                   "size":  14040190,
+                   "notes":  "Knobs dos Ajustes, MIDI, Aparencia e painel do TONE3000 sem a marca reta em cima (pareciam rachados). Ajustes organizados em seis blocos."
                },
     "previous":  {
-                     "version":  "5.0.51",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.51-beta65.exe",
-                     "sha256":  "f0722b6119280802aa83b0cc53cd60aefd99690c66b1f1e4d3b5e25da931bb1b",
-                     "size":  14030924
+                     "version":  "5.0.52",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.52-beta66.exe",
+                     "sha256":  "1f904b828ac4728a642d4da0cffad4dc72c49d7ef1366d15eb5ee849fad7c064",
+                     "size":  14035212
                  }
 }
