@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.57",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.57-beta71.exe",
-                   "sha256":  "cd0f767fd5f08199bf0e1d083761fc5bee1e597cc57df84aa2da8cdcc47117cd",
-                   "size":  14037381,
-                   "notes":  "Mixer: cada linha agora tem nivel e balanco. Entrada estereo: nova opcao \"Somar em mono\"."
+                   "version":  "5.0.58",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.58-beta72.exe",
+                   "sha256":  "9c384792ba3c35fecdd5a5eb3e3f2d09feb2709292facf3ba24e7fd7ee681467",
+                   "size":  14039428,
+                   "notes":  "Bypass de verdade: com o bloco em bypass o Genesis para de chamar o plugin (CPU perto de zero, sem mudar a latência). A cauda de delay e reverb corta ao entrar em bypass. Também leva a correção de segurança do TONE3000."
                },
     "previous":  {
-                     "version":  "5.0.56",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.56-beta70.exe",
-                     "sha256":  "efd6e591eeffbb8f5d36a8c0f992bf1a43ab581632f8408ab46efcce7d05aa4e",
-                     "size":  14034261
+                     "version":  "5.0.57",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.57-beta71.exe",
+                     "sha256":  "cd0f767fd5f08199bf0e1d083761fc5bee1e597cc57df84aa2da8cdcc47117cd",
+                     "size":  14037381
                  }
 }
