@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.58",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.58-beta72.exe",
-                   "sha256":  "9c384792ba3c35fecdd5a5eb3e3f2d09feb2709292facf3ba24e7fd7ee681467",
-                   "size":  14039428,
-                   "notes":  "Bypass de verdade: com o bloco em bypass o Genesis para de chamar o plugin (CPU perto de zero, sem mudar a latência). A cauda de delay e reverb corta ao entrar em bypass. Também leva a correção de segurança do TONE3000."
+                   "version":  "5.0.59",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.59-beta73.exe",
+                   "sha256":  "bd85707563b57a1f5f4cad2d4e751242315426ee47020a247dc4781105e51ad0",
+                   "size":  14050510,
+                   "notes":  "Editor: pasta TONE3000 nos cartuchos com os tones baixados e aba Modelos no painel do tone. O BYP do bloco agora e independente do botao de ligar do plugin."
                },
     "previous":  {
-                     "version":  "5.0.57",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.57-beta71.exe",
-                     "sha256":  "cd0f767fd5f08199bf0e1d083761fc5bee1e597cc57df84aa2da8cdcc47117cd",
-                     "size":  14037381
+                     "version":  "5.0.58",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.58-beta72.exe",
+                     "sha256":  "9c384792ba3c35fecdd5a5eb3e3f2d09feb2709292facf3ba24e7fd7ee681467",
+                     "size":  14039428
                  }
 }
