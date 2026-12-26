@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.59",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.59-beta73.exe",
-                   "sha256":  "bd85707563b57a1f5f4cad2d4e751242315426ee47020a247dc4781105e51ad0",
-                   "size":  14050510,
-                   "notes":  "Editor: pasta TONE3000 nos cartuchos com os tones baixados e aba Modelos no painel do tone. O BYP do bloco agora e independente do botao de ligar do plugin."
+                   "version":  "5.0.60",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.60-beta74.exe",
+                   "sha256":  "2c8b8c62976ffdc11ae6db5a097a9b07fdaf7cb3c918b9c74e6240c772a2b4ad",
+                   "size":  14051995,
+                   "notes":  "Manutencao: o catalogo de plugins da Loja agora inclui o FuzzMuff (fuzz de 4 transistores, CrownFx) e o teste de bypass do Flatline foi reforcado. Sem mudancas na interface nem no audio do Genesis."
                },
     "previous":  {
-                     "version":  "5.0.58",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.58-beta72.exe",
-                     "sha256":  "9c384792ba3c35fecdd5a5eb3e3f2d09feb2709292facf3ba24e7fd7ee681467",
-                     "size":  14039428
+                     "version":  "5.0.59",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.59-beta73.exe",
+                     "sha256":  "bd85707563b57a1f5f4cad2d4e751242315426ee47020a247dc4781105e51ad0",
+                     "size":  14050510
                  }
 }
