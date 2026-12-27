@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.61",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.61-beta75.exe",
-                   "sha256":  "a49d7707fbe471dc6df6b4eab8cc5d8bf5abee63b1f019df00ca15c544bce3e1",
-                   "size":  14303909,
-                   "notes":  "NAM e IR novo: vitrine com filtros da TONE3000, testador com três modos (sozinho, um contra o outro e juntos), guitarra de demonstração para ouvir sem tocar, tela de conectar a conta, nome do tone no bloco e tipo do pedal."
+                   "version":  "5.0.62",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.62-beta76.exe",
+                   "sha256":  "e025cb437e345248fbf8d7dc192d0c87ebd4cf102eee79b560e53b05eb844557",
+                   "size":  14329397,
+                   "notes":  "NAM e IR: comparar em cada tone e \"Testar com outro\", parecidos (mesma marca ou nome de modelo), favoritos neste PC, apagar baixados com aviso, e o botão de verificado agora responde com um aviso."
                },
     "previous":  {
-                     "version":  "5.0.60",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.60-beta74.exe",
-                     "sha256":  "2c8b8c62976ffdc11ae6db5a097a9b07fdaf7cb3c918b9c74e6240c772a2b4ad",
-                     "size":  14051995
+                     "version":  "5.0.61",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.61-beta75.exe",
+                     "sha256":  "a49d7707fbe471dc6df6b4eab8cc5d8bf5abee63b1f019df00ca15c544bce3e1",
+                     "size":  14303909
                  }
 }
