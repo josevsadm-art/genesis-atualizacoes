@@ -2,16 +2,16 @@
     "schema":  1,
     "product":  "Genesis",
     "latest":  {
-                   "version":  "5.0.63",
-                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.63-beta77.exe",
-                   "sha256":  "cec00fe3245be266088a21241e3e8e5f45e3e5825ab06b1b22743abe59b8410e",
-                   "size":  14339988,
-                   "notes":  "TONE3000: filtros Verificado, tamanho, marca e modelo, tags e criador; Testar não guarda mais o tone em Baixados; a aba \"NAM e IR\" agora se chama TONE3000; nomes de modelo aparecem inteiros."
+                   "version":  "5.0.64",
+                   "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.64-beta78.exe",
+                   "sha256":  "099a446f730b08eb8a7ffe8b0c7cbea85e67f5f115c8bd87817a7a9e19ef72d9",
+                   "size":  14344780,
+                   "notes":  "Editor: nova pasta Roteamento na coluna de cartuchos (Split, Mixer, Send e Return); o segundo toque no slot vazio não abre mais o menu. Fontes: letras mais bem distribuídas, sem espremer, em várias telas, e nomes inteiros. Mudança interna no kit visual dos plugins."
                },
     "previous":  {
-                     "version":  "5.0.62",
-                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.62-beta76.exe",
-                     "sha256":  "e025cb437e345248fbf8d7dc192d0c87ebd4cf102eee79b560e53b05eb844557",
-                     "size":  14329397
+                     "version":  "5.0.63",
+                     "url":  "https://raw.githubusercontent.com/josevsadm-art/genesis-atualizacoes/main/Genesis-Setup-5.0.63-beta77.exe",
+                     "sha256":  "cec00fe3245be266088a21241e3e8e5f45e3e5825ab06b1b22743abe59b8410e",
+                     "size":  14339988
                  }
 }
